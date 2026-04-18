@@ -52,7 +52,7 @@ $url="https://raw.githubusercontent.com/alexpreli/list-files-chronologically/mai
 
 ![Download and run command example](assets/download_and_run_cmd.png)
 
-You can download the script file (`LIST_FILES_CHRONOLOGICALLY_v1.PS1`) from [here](https://github.com/alexpreli) and you can find it in the official GitHub repository.
+You can find the script file (`LIST_FILES_CHRONOLOGICALLY_v1.PS1`) [**here**](https://github.com/alexpreli/list-files-chronologically/blob/main/LIST_FILES_CHRONOLOGICALLY_v1.PS1) and download it using the "Download raw file" button.
 
 ### A Clear Data Comparison
 
